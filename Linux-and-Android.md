@@ -24,20 +24,20 @@ These instructions are tested on a Windows 10 Hyper-V Ubuntu default image, thou
 
 5. Install necessary packages
 
-`sudo apt-get install -y git
-sudo apt-get install -y curl
-sudo apt-get install -y wget
-sudo apt-get install -y python2
-sudo apt-get install -y python
-sudo apt-get install -y openjdk-8-jre-headless
-sudo apt-get install -y lsb-core'
+`sudo apt-get install -y git`
+`sudo apt-get install -y curl`
+`sudo apt-get install -y wget`
+`sudo apt-get install -y python2`
+`sudo apt-get install -y python`
+`sudo apt-get install -y openjdk-8-jre-headless`
+`sudo apt-get install -y lsb-core'
 
 6. Install [.NET Core 3.1 SDK](https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu) using the [working instructions](https://solrevdev.com/2019/12/07/unable-to-locate-package-dotnet-sdk-3.1.html)
 
-`curl https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add -
-sudo apt-add-repository https://packages.microsoft.com/ubuntu/20.04/prod
-sudo apt-get update
-sudo apt-get install -y dotnet-sdk-3.1`
+`curl https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add -`
+`sudo apt-add-repository https://packages.microsoft.com/ubuntu/20.04/prod`
+`sudo apt-get update`
+`sudo apt-get install -y dotnet-sdk-3.1`
 
 7. Install the Chromium [Depot Tools](https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up), which manage the Chromium project of which WebRtc is a part.
 
