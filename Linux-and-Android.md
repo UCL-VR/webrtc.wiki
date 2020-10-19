@@ -80,9 +80,14 @@ These instructions are tested on a Windows 10 Hyper-V Ubuntu default image, thou
 
 * `gclient sync`
 
-15. Enter the Unity directory and build.
+15. Enter the Unity directory.
 
 * `cd /home/user/webrtc-checkout/src/sdk/dotnet/unity`
 
-[1] This is installed on the [ISO](https://ubuntu.com/download/desktop) offered by Canonical.
-[2] Todo, stop this actually evaluating whole path into .bashrc
+16. Build for (a) Linux or (b) Android
+
+* `dotnet build unity.msbuildproj -property:Target=LinuxX64;`
+* `dotnet build unity.msbuildproj -property:Target=Android;`
+
+[1] Newer versions of the JRE are installed on the [ISO](https://ubuntu.com/download/desktop) offered by Canonical.
+[2] Todo; stop this actually evaluating whole path into .bashrc
