@@ -73,13 +73,13 @@ These instructions are tested on a Windows 10 Hyper-V Ubuntu image, though where
 
 13. Fetch the fork over the existing checkout
 
-* `git remote add fork git@github.com:sebjf/webrtc.git`
+* `git remote add fork https://github.com/sebjf/webrtc.git`
 * `git fetch fork`
-* `git checkout fork uclvr-master`
+* `git checkout fork/uclvr-master`
 
-14. Re-sync
+14. Re-sync (with Delete, as there may be newer dependencies added since the last update to the fork).
 
-* `gclient sync`
+* `gclient sync -D`
 
 15. Enter the Unity directory.
 
