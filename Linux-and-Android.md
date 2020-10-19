@@ -1,15 +1,16 @@
 # Introduction
 
-This page describes how to configure a VM to build the WebRtc for Android and Linux. It is possible to cross-compile to Windows but that is not supported in this document. We recommend using a Windows VM for that.
+This page describes how to configure a VM to build the WebRtc for Android and Linux. It is possible to cross-compile to Windows but that is not supported in this document. We recommend using a Windows VM for building to Windows.
 
-These instructions are tested on a Windows 10 Hyper-V Ubuntu default image, though were differences to other images are known they are noted.
+These instructions are tested on a Windows 10 Hyper-V Ubuntu image, though where differences in other images are known they are noted.
 
 # Notes
 
 * Docker is not supported because snapsd, which is a dependency of install-build-deps-android.sh, does not work in Docker.
-* Hyper-V on Windows 10 Enhanced Session does not work. The easiest way to complete the instructions below is to `sudo apt install openssh-server` and use Putty to interact with the machine.
-* Beware Hyper-V also puts the machine on an internal switch. Create a new virtual switch with mode set to external and set this as the VM's switch to connect to the internet.
-* Yet more Hyper-V: the virtual hard disk size is initially limited to 12GB. Expand this using the Edit Disk... option under Actions (right hand pane) to 25 GB.
+* Hyper-V on Windows 10 has a few issues:
+1. Enhanced Session does not work. The easiest way to complete the tasks below is to `sudo apt install openssh-server` and use Putty to SSH into the VM.
+2. The machine by default is put on an internal virtual switch. Create a new virtual switch with mode set to external and set this as the VM's switch to connect to the internet.
+3. The virtual hard disk size is initially limited to 12GB. Ensure you create it with, or expand it to, to 100GB before beginning.
 
 # Instructions
 
