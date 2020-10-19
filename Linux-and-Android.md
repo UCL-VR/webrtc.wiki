@@ -87,8 +87,8 @@ These instructions are tested on a Windows 10 Hyper-V Ubuntu image, though where
 
 16. Build for (a) Linux or (b) Android
 
-* `dotnet build unity.msbuildproj -property:Target=LinuxX64;`
-* `dotnet build unity.msbuildproj -property:Target=Android;`
+* `dotnet build unity.msbuildproj -property:Targets=LinuxX64;`
+* `dotnet build unity.msbuildproj -property:Targets=Android;`
 
 [1] Newer versions of the JRE are installed on the [ISO](https://ubuntu.com/download/desktop) offered by Canonical.
 [2] Todo; stop this actually evaluating whole path into .bashrc
