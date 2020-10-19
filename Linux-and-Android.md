@@ -6,9 +6,10 @@ These instructions are tested on a Windows 10 Hyper-V Ubuntu default image, thou
 
 # Notes
 
-* Docker is unfortunately not supported because snapsd, which is a dependency of install-build-deps-android.sh, does not work in Docker.
+* Docker is not supported because snapsd, which is a dependency of install-build-deps-android.sh, does not work in Docker.
 * Hyper-V on Windows 10 Enhanced Session does not work. The easiest way to complete the instructions below is to `sudo apt install openssh-server` and use Putty to interact with the machine.
 * Beware Hyper-V also puts the machine on an internal switch. Create a new virtual switch with mode set to external and set this as the VM's switch to connect to the internet.
+* Yet more Hyper-V: the virtual hard disk size is initially limited to 12GB. Expand this using the Edit Disk... option under Actions (right hand pane) to 25 GB.
 
 # Instructions
 
@@ -30,7 +31,7 @@ These instructions are tested on a Windows 10 Hyper-V Ubuntu default image, thou
 * `sudo apt-get install -y python2`
 * `sudo apt-get install -y python`
 * `sudo apt-get install -y openjdk-8-jre-headless`
-* `sudo apt-get install -y lsb-core'
+* `sudo apt-get install -y lsb-core`
 
 6. Install [.NET Core 3.1 SDK](https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu) using the [working instructions](https://solrevdev.com/2019/12/07/unable-to-locate-package-dotnet-sdk-3.1.html)
 
@@ -69,7 +70,19 @@ These instructions are tested on a Windows 10 Hyper-V Ubuntu default image, thou
 
 *  `build/install-build-deps-android.sh`
 
+13. Fetch the fork over the existing checkout
 
+* `git remote add fork git@github.com:sebjf/webrtc.git`
+* `git fetch fork`
+* `git checkout fork uclvr-master`
+
+14. Re-sync
+
+* `gclient sync`
+
+15. Enter the Unity directory and build.
+
+* `cd /home/user/webrtc-checkout/src/sdk/dotnet/unity`
 
 [1] This is installed on the [ISO](https://ubuntu.com/download/desktop) offered by Canonical.
 [2] Todo, stop this actually evaluating whole path into .bashrc
