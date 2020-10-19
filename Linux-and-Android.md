@@ -24,13 +24,13 @@ These instructions are tested on a Windows 10 Hyper-V Ubuntu default image, thou
 
 5. Install necessary packages
 
-*`sudo apt-get install -y git`
-*`sudo apt-get install -y curl`
-*`sudo apt-get install -y wget`
-*`sudo apt-get install -y python2`
-*`sudo apt-get install -y python`
-*`sudo apt-get install -y openjdk-8-jre-headless`
-*`sudo apt-get install -y lsb-core'
+* `sudo apt-get install -y git`
+* `sudo apt-get install -y curl`
+* `sudo apt-get install -y wget`
+* `sudo apt-get install -y python2`
+* `sudo apt-get install -y python`
+* `sudo apt-get install -y openjdk-8-jre-headless`
+* `sudo apt-get install -y lsb-core'
 
 6. Install [.NET Core 3.1 SDK](https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu) using the [working instructions](https://solrevdev.com/2019/12/07/unable-to-locate-package-dotnet-sdk-3.1.html)
 
