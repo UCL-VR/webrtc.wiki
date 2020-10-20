@@ -8,7 +8,7 @@ These instructions are tested on a Windows 10 Hyper-V Ubuntu image, though where
 
 * Docker is not supported because snapsd, which is a dependency of install-build-deps-android.sh, does not work in Docker.
 * Hyper-V on Windows 10 has a few issues:
-1. Enhanced Session does not work. The easiest way to complete the tasks below is to `sudo apt install openssh-server` and use Putty to SSH into the VM.
+1. Enhanced Session does not work. The easiest way to complete the tasks below is to `sudo apt install openssh-server` and use Putty to SSH into the VM, then use WinSCP to download the binaries.
 2. The machine by default is put on an internal virtual switch. Create a new virtual switch with mode set to external and set this as the VM's switch to connect to the internet.
 3. The virtual hard disk size is initially limited to 12GB. Ensure you create it with, or expand it to, to 100GB before beginning.
 
