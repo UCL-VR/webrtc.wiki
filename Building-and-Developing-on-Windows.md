@@ -1,5 +1,45 @@
-# Building the Visual Studio Project
+# Development
 
-In the src directory give the command `gn gen --ide=vs out\Default`. This will create the `sln` in `out/Default`, which can be used to attach the debugger to a running process.
+The expected development environment is Windows with Visual Studio, though the toolchain should support any platform.
 
-The webrtc managed `csproj` can be added to the solution by using the `Add Existing Item` command.
+The Chromium tools have three components:
+
+* Utilities, such as fetch & gclient
+* [GN](https://chromium.googlesource.com/chromium/src/tools/gn/+/48062805e19b4697c5fbd926dc649c78b6aaa138/README.md), the meta-build system for NinjaBuild
+* [NinjaBuild](https://ninja-build.org/) itself, which actually builds the project
+
+Additionally, the WebRtc fork uses dotnet to build both the managed and unmanaged components with an msbuild project (unity.msbuild).
+
+# Getting depot-tools
+
+1. Clone the Chromium Depot Tools into a directory
+
+`git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git`
+
+# Getting the project
+
+1. Fetch the webrtc part of Chromium into another directory (parallel to depot_tools). This creates the .gclient and src directory, under which the fork can be checked out.
+
+* `mkdir webrtc-checkout`
+* `cd webrtc-checkout`
+* `fetch --nohooks --no-history webrtc`
+
+2. Perform GClient Sync. This will create the initial gclient files.
+
+* `gclient sync`
+
+3. Fetch the fork over the existing checkout
+
+* `git remote add fork https://github.com/sebjf/webrtc.git`
+* `git fetch fork`
+* `git checkout fork/uclvr-master`
+
+4. Re-sync (with Delete, as there may be newer dependencies added since the last update to the fork). This can be done in `src`.
+
+* `gclient sync -D`
+
+5. Generate the Visual Studio Solution. This will create the `sln` in `out/Default`, which can be used to attach the debugger to a running process.
+
+* `gn gen --ide=vs out\Default`
+
+6. Add the webrtc managed `csproj` to the solution by using the `Add Existing Item` command. 
