@@ -14,7 +14,7 @@ Additionally, the WebRtc fork uses dotnet to build both the managed and unmanage
 
 1. Clone the Chromium Depot Tools into a directory
 
-`git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git`
+* `git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git`
 
 ## Getting the project
 
