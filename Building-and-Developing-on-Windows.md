@@ -10,13 +10,13 @@ The Chromium tools have three components:
 
 Additionally, the WebRtc fork uses dotnet to build both the managed and unmanaged components with an msbuild project (unity.msbuild).
 
-# Getting depot-tools
+## Getting depot-tools
 
 1. Clone the Chromium Depot Tools into a directory
 
 `git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git`
 
-# Getting the project
+## Getting the project
 
 1. Fetch the webrtc part of Chromium into another directory (parallel to depot_tools). This creates the .gclient and src directory, under which the fork can be checked out.
 
