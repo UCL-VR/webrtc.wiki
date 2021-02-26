@@ -10,6 +10,13 @@ The Chromium tools have three components:
 
 Additionally, the WebRtc fork uses dotnet to build both the managed and unmanaged components with an msbuild project (unity.msbuild).
 
+Before beginning, ensure that you have all the [necessary Visual Studio components](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md) installed. These can be installed through the Visual Studio Installer.
+
+* Desktop development with C++
+* MFC/ATL support
+* Windows 10 SDK version 10.0.19041 or higher
+* SDK Debugging Tools (Debugging Tools for Windows)
+
 ## Getting depot-tools
 
 1. Clone the Chromium Depot Tools into a directory
@@ -28,6 +35,10 @@ cmd /k
 ```
 
 The `cmd /k` command at the end leaves the terminal open with the existing settings, so the environment is accessible by double clicking the batch file in explorer.
+
+3. Run `gclient` without any arguments to ensure that all dependencies are downloaded.
+
+
 
 ## Getting the project
 
