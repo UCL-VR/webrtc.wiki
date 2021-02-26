@@ -33,8 +33,8 @@ The `cmd /k` command at the end leaves the terminal open with the existing setti
 
 1. Fetch the webrtc part of Chromium into another directory (parallel to depot_tools). This creates the .gclient and src directory, under which the fork can be checked out.
 
-* `mkdir webrtc-checkout`
-* `cd webrtc-checkout`
+* `mkdir webrtc_checkout`
+* `cd webrtc_checkout`
 * `fetch --nohooks --no-history webrtc`
 
 2. Perform GClient Sync. This will create the initial gclient files.
