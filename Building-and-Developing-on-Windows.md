@@ -20,11 +20,9 @@ To avoid interfering with the system configuration, it is recommended to create 
 
 2. Create a batch file with an adjusted PATH, and toolchain settings:
 
-`SET "PATH=D:\UCL\webrtc\webrtcbuild\depot_tools;%PATH%;"`
-
-`SET DEPOT_TOOLS_WIN_TOOLCHAIN=0`
-
-``SET GYP_MSVS_VERSION=2019``
+``SET "PATH=D:\UCL\webrtc\webrtcbuild\depot_tools;%PATH%;"
+SET DEPOT_TOOLS_WIN_TOOLCHAIN=0
+SET GYP_MSVS_VERSION=2019``
 
 This batch file can be run in a new terminal by creating a shortcut to `cmd.exe` with the flag `/k`
 
