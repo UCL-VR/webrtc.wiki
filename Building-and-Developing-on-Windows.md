@@ -68,4 +68,6 @@ The `cmd /k` command at the end leaves the terminal open with the existing setti
 
 6. Add the webrtc managed `csproj` to the solution by using the `Add Existing Item` command. 
 
+Once in Visual Studio, the project is more easily explored using the `Folder View` in `Solution Explorer`.
+
 For further details see the Chromium Projects [Get the Code](https://www.chromium.org/developers/how-tos/get-the-code) page.
