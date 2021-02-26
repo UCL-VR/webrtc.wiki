@@ -56,3 +56,5 @@ The `cmd /k` command at the end leaves the terminal open with the existing setti
 * `gn gen --ide=vs out\Default`
 
 6. Add the webrtc managed `csproj` to the solution by using the `Add Existing Item` command. 
+
+For further details see the Chromium Projects [Get the Code](https://www.chromium.org/developers/how-tos/get-the-code) page.
