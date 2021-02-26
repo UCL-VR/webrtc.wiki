@@ -24,9 +24,12 @@ To avoid interfering with the system configuration, it is recommended to create 
 SET "PATH=D:\UCL\webrtc\webrtcbuild\depot_tools;%PATH%;"
 SET DEPOT_TOOLS_WIN_TOOLCHAIN=0
 SET GYP_MSVS_VERSION=2019
+cd webrtc_checkout
+cd src
+cmd /k
 ```
 
-This batch file can be run in a new terminal by creating a shortcut to `cmd.exe` with the flag `/k`
+The `cmd /k` command at the end leaves the terminal open with the existing settings, so the environment is accessible by double clicking the batch file in explorer.
 
 ## Getting the project
 
