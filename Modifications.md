@@ -1,5 +1,7 @@
-The WebRtc library itself has been modified (beyond Pixiv's modifications) in the following ways.
+The WebRtc library itself has been modified (beyond Pixiv's modifications) in the following ways. (This changelist does not include wrapper alterations.)
 
-1. `AudioDeviceWindowsCore::BuiltInAECIsAvailable()` (audio_device_core_win.cc) has been modified to always return `false`. See [Issue #6](https://github.com/sebjf/webrtc/issues/6). 
-2. The default audio device for Windows has been changed from `kDefaultCommunicationDevice` to `kDefaultDevice`. See [this thread](https://bugzilla.mozilla.org/show_bug.cgi?id=1546237) for more information. The change is made by updating the `AUDIO_DEVICE_ID` define in `adm_helpers.cc` and (legacy) the `_inputDevice` & `_outputDevice` initialisers in `audio_device_core_win.cc`.
-3. The recording channel options `_recChannelsPrioList` for the Windows Core Audio has been changed from `1,2 & 4` to `1 & 2`, as `audio_transport_impl.cc` has an RTC Debug Check that the number of channels is less than or equal to 2. Commit [d5670e1](https://github.com/UCL-VR/webrtc/commit/d5670e1ecb3da3bda9331c17b6037f2456c0efa4)
+1. `AudioDeviceWindowsCore::BuiltInAECIsAvailable()` (audio_device_core_win.cc) has been modified to always return `false`. See [Issue #6](https://github.com/sebjf/webrtc/issues/6), [b19352](https://github.com/UCL-VR/webrtc/commit/b19352dbaa1b9752f5fd5c25f6e351d0b10c55ad).
+
+2. The default audio device for Windows has been changed from `kDefaultCommunicationDevice` to `kDefaultDevice`. See [this thread](https://bugzilla.mozilla.org/show_bug.cgi?id=1546237) for more information. The change is made by updating the `AUDIO_DEVICE_ID` define in `adm_helpers.cc` and (legacy) the `_inputDevice` & `_outputDevice` initialisers in `audio_device_core_win.cc`. See [ad4aa2f](https://github.com/UCL-VR/webrtc/commit/ad4aa2ff1bf6526832fac4cb61c46e63636755e6), [a525fb](https://github.com/UCL-VR/webrtc/commit/a525fb40b985ed2242ff33c43eb72c5beba195bd).
+
+3. The recording channel options `_recChannelsPrioList` for the Windows Core Audio has been changed from `1,2 & 4` to `1 & 2`, as `audio_transport_impl.cc` has an RTC Debug Check that the number of channels is less than or equal to 2. See [d5670e1](https://github.com/UCL-VR/webrtc/commit/d5670e1ecb3da3bda9331c17b6037f2456c0efa4).
