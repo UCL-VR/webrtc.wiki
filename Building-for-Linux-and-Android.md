@@ -18,9 +18,10 @@ These instructions are tested on a Windows 10 Hyper-V Ubuntu image, though where
 
 2. Create a user called `user`
 
-3. Uninstall conflicting packages
+3. Uninstall conflicting packages.
 
 * `openjdk-jre > 8`[1]
+* `sudo apt list --installed | grep jdk` (To check for existing packages)
 
 4. Run `sudo apt-get update`
 
@@ -90,6 +91,6 @@ These instructions are tested on a Windows 10 Hyper-V Ubuntu image, though where
 * `dotnet build unity.msbuildproj -property:Targets=LinuxX64` [3]
 * `dotnet build unity.msbuildproj -property:Targets=Android`
 
-[1] Newer versions of the JRE are installed on the [ISO](https://ubuntu.com/download/desktop) offered by Canonical.
+[1] Newer versions of the JRE are sometimes installed on the [ISO](https://ubuntu.com/download/desktop) offered by Canonical.
 [2] Todo; stop this actually evaluating whole path into .bashrc
 [3] The debug build for Linux exceeds GitHubs file size limit. When building to distribute, build for Release by adding `-property:Configuration=Release` to the build command.
