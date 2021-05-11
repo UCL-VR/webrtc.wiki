@@ -54,6 +54,7 @@ The `cmd /k` command at the end leaves the terminal open with the existing setti
 
 3. Fetch the fork over the existing checkout
 
+* `cd src`
 * `git remote add ucl git@github.com:UCL-VR/webrtc.git`
 * `git fetch ucl`
 * `git checkout ucl/ucl-main`
