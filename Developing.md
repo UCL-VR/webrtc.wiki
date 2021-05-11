@@ -1,6 +1,6 @@
-The expected development environment is Windows with Visual Studio, though the toolchain should support any common platform.
+The expected development environment is Windows with Visual Studio, though the toolchain should support any common platform. The WebRtc project is part of Chromium, and built using the Chromium build tools.
 
-## Tools
+## Development Environment
 
 The Chromium tools have three components:
 
@@ -21,7 +21,7 @@ Before beginning, ensure that you have all the [necessary Visual Studio componen
 
 1. Clone the Chromium Depot Tools into a directory
 
-* `git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git`
+`git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git`
 
 To avoid interfering with the system configuration, it is recommended to create a batch file to configure a terminal for Depot Tools.
 
@@ -43,28 +43,31 @@ The `cmd /k` command at the end leaves the terminal open with the existing setti
 
 1. Fetch the webrtc part of Chromium into another directory (parallel to depot_tools). This creates the .gclient and src directory, under which the fork can be checked out.
 
-* `mkdir webrtc_checkout`
-* `cd webrtc_checkout`
-* `fetch --nohooks --no-history webrtc`
+```
+mkdir webrtc_checkout
+cd webrtc_checkout
+fetch --nohooks --no-history webrtc
+```
 
 2. Perform GClient Sync. This will create the initial gclient files.
 
-* `gclient sync`
+`gclient sync`
 
 3. Fetch the fork over the existing checkout
 
-* `cd src`
-* `git remote add ucl git@github.com:UCL-VR/webrtc.git`
-* `git fetch ucl`
-* `git checkout ucl/ucl-main`
+```cd src
+git remote add ucl git@github.com:UCL-VR/webrtc.git
+git fetch ucl
+git checkout ucl/ucl-main
+```
 
 4. Re-sync (with Delete, as there may be newer dependencies added since the last update to the fork). This can be done in `src`.
 
-* `gclient sync -D`
+`gclient sync -D`
 
 5. Generate the Visual Studio Solution. This will create the `sln` in `out/Default`, which can be used to attach the debugger to a running process.
 
-* `gn gen --ide=vs out\Default`
+`gn gen --ide=vs out\Default`
 
 6. Add the webrtc managed `csproj` to the solution by using the `Add Existing Item` command. 
 
