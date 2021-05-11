@@ -77,3 +77,4 @@ For further details see the Chromium Projects [Get the Code](https://www.chromiu
 
 ## Upgrading
 
+To upgrade the version of WebRtc, merge an upstream branch into `ucl-main` and rebuild. The Chromium releases are listed in the [Schedule dashboard](https://chromiumdash.appspot.com/schedule). The [Branches](https://chromiumdash.appspot.com/branches) dashboard will point to individual branch heads.
