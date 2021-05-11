@@ -1,6 +1,6 @@
 The expected development environment is Windows with Visual Studio, though the toolchain should support any common platform. The WebRtc project is part of Chromium, and built using the Chromium build tools.
 
-The WebRtc library is meant to be used by browser _developers_ and the native API is not [standardised](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API). Check the [discussion group](https://groups.google.com/g/discuss-webrtc) for breaking changes before working on the wrapper.
+The WebRtc library is meant to be used by browser developers, and the native API is not [standardised](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API); check the [discussion group](https://groups.google.com/g/discuss-webrtc) for recent changes.
 
 ## Development Environment
 
