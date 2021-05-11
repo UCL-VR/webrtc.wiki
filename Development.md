@@ -74,3 +74,9 @@ git checkout ucl/ucl-main
 Once in Visual Studio, the project is more easily explored using the `Folder View` in `Solution Explorer`.
 
 For further details see the Chromium Projects [Get the Code](https://www.chromium.org/developers/how-tos/get-the-code) page.
+
+## NinjaBuild
+
+The build is controlled by [NinjaBuild](https://chromium.googlesource.com/chromium/src/tools/gn/+/48062805e19b4697c5fbd926dc649c78b6aaa138/README.md). GN is driven through the `.gn` files throughout the project hierarchy. 
+
+The `.gn` files define modules, that can be added as dependencies to higher modules, and the source files that make up those modules. If new source files should be added to the project, the `.gn` files for the module (or directory) must also be modified. As an example, see the initial [commit that added the .NET bindings](https://github.com/pixiv/webrtc/commit/01c4ce0a73a747f0106a8d5d5eb45be3aab3365a#diff-4eaebbcd1dc0da11e3a3ce488290bfc6).
