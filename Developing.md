@@ -39,7 +39,7 @@ The `cmd /k` command at the end leaves the terminal open with the existing setti
 3. Run `gclient` without any arguments to ensure that all dependencies are downloaded.
 
 
-## Getting the project
+### Getting the project
 
 1. Fetch the webrtc part of Chromium into another directory (parallel to depot_tools). This creates the .gclient and src directory, under which the fork can be checked out.
 
