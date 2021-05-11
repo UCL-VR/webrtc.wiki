@@ -54,9 +54,9 @@ The `cmd /k` command at the end leaves the terminal open with the existing setti
 
 3. Fetch the fork over the existing checkout
 
-* `git remote add fork https://github.com/sebjf/webrtc.git`
-* `git fetch fork`
-* `git checkout fork/uclvr-master`
+* `git remote add ucl git@github.com:UCL-VR/webrtc.git`
+* `git fetch ucl`
+* `git checkout ucl/ucl-main`
 
 4. Re-sync (with Delete, as there may be newer dependencies added since the last update to the fork). This can be done in `src`.
 
