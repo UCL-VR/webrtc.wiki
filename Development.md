@@ -74,7 +74,3 @@ git checkout ucl/ucl-main
 Once in Visual Studio, the project is more easily explored using the `Folder View` in `Solution Explorer`.
 
 For further details see the Chromium Projects [Get the Code](https://www.chromium.org/developers/how-tos/get-the-code) page.
-
-## Upgrading
-
-To upgrade the version of WebRtc, merge an upstream branch into `ucl-main` and rebuild. The Chromium releases are listed in the [Schedule dashboard](https://chromiumdash.appspot.com/schedule). The [Branches](https://chromiumdash.appspot.com/branches) dashboard will point to individual branch heads.
