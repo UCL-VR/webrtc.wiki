@@ -74,7 +74,7 @@ These instructions are tested on a Windows 10 Hyper-V Ubuntu image, though where
 
 13. Fetch the fork over the existing checkout
 
-* `git remote add ucl git@github.com:UCL-VR/webrtc.git`
+* `git remote add ucl https://github.com/UCL-VR/webrtc.git`
 * `git fetch ucl`
 * `git checkout ucl/ucl-main`
 
