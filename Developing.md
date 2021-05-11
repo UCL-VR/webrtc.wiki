@@ -1,6 +1,6 @@
-## Environment
-
 The expected development environment is Windows with Visual Studio, though the toolchain should support any common platform.
+
+## Tools
 
 The Chromium tools have three components:
 
@@ -17,7 +17,7 @@ Before beginning, ensure that you have all the [necessary Visual Studio componen
 * Windows 10 SDK version 10.0.19041 or higher
 * SDK Debugging Tools (Debugging Tools for Windows)
 
-## Getting depot-tools
+### Getting depot-tools
 
 1. Clone the Chromium Depot Tools into a directory
 
