@@ -1,5 +1,3 @@
-# Development
-
 The expected development environment is Windows with Visual Studio, though the toolchain should support any common platform.
 
 The Chromium tools have three components:
@@ -39,7 +37,6 @@ The `cmd /k` command at the end leaves the terminal open with the existing setti
 3. Run `gclient` without any arguments to ensure that all dependencies are downloaded.
 
 
-
 ## Getting the project
 
 1. Fetch the webrtc part of Chromium into another directory (parallel to depot_tools). This creates the .gclient and src directory, under which the fork can be checked out.
@@ -72,3 +69,6 @@ The `cmd /k` command at the end leaves the terminal open with the existing setti
 Once in Visual Studio, the project is more easily explored using the `Folder View` in `Solution Explorer`.
 
 For further details see the Chromium Projects [Get the Code](https://www.chromium.org/developers/how-tos/get-the-code) page.
+
+## Upgrading
+
