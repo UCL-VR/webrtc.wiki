@@ -6,7 +6,7 @@ For example, to upgrade to M88, use the [Branches dashboard](https://chromiumdas
 git pull origin refs/branch-heads/4324
 ```
 
-Most of the wrapper functionality is in its own directory, so merge conflicts are often minimal and straightforward to resolve. The most likely conflicts will be in the build (`gn`) files, and in the video processing.
+Most of the wrapper functionality is in its own directory, so merge conflicts are often minimal and straightforward to resolve. The most likely conflicts will be in the build (`gn`) files.
 
 ### References
 
