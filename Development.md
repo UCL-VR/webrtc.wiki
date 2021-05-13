@@ -82,3 +82,16 @@ For further details see the Chromium Projects [Get the Code](https://www.chromiu
 The build is controlled by [NinjaBuild](https://chromium.googlesource.com/chromium/src/tools/gn/+/48062805e19b4697c5fbd926dc649c78b6aaa138/README.md). GN is driven through the `.gn` files throughout the project hierarchy. 
 
 The `.gn` files define modules, that can be added as dependencies to higher modules, and the source files that make up those modules. If new source files should be added to the project, the `.gn` files for the module (or directory) must also be modified. As an example, see the initial [commit that added the .NET bindings](https://github.com/pixiv/webrtc/commit/01c4ce0a73a747f0106a8d5d5eb45be3aab3365a#diff-4eaebbcd1dc0da11e3a3ce488290bfc6).
+
+The gn reference is available [here](https://gn.googlesource.com/gn/+/refs/heads/main/docs/reference.md#var_configs).
+
+When a build is invoked, gn will traverse the BUILD.gn files starting from the top level BUILD.gn, adding dependencies as it goes. Each depedency will come with a set of build instructions, such as command line arguments and defines from configs. The built objects are created in a shadow hierarchy under `unity/obj/Debug/build` or `unity/obj/Release/build`.
+
+In these folders are the intermediate files - such as object files for individual c/cpp files, and shared libraries.
+
+For example, the libjingle_peerconnection_so.so library is defined in the `sdk\android\BUILD.gn` file as `rtc_shared_library("libjingle_peerconnection_so")`. In `sdk\dotnet\unity\obj\Debug\build\android\arm64-v8a\` there is the final `.so`. In the `src/sdk/dotnet/unity/obj/Debug/build/android/armeabi-v7a/obj/sdk/android` folder there is the `libjingle_peerconnection_so.ninja` file that contains the command line instructions to build the shared library.
+
+With these files it is possible to debug the build and find where symbols go missing.
+
+
+
