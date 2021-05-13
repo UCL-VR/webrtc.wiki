@@ -8,7 +8,7 @@ The Chromium tools have three components:
 
 Additionally, the WebRtc fork uses dotnet to build both the managed and unmanaged components with an msbuild project (unity.msbuild).
 
-Before beginning, ensure that you have all the [necessary Visual Studio components](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md) installed. These can be installed through the Visual Studio Installer.
+Before beginning, ensure that you have all the [necessary Visual Studio components](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md) installed. These can be installed through the Visual Studio Installer, and the debugging tools via the SDK's [Apps & Features](https://stackoverflow.com/questions/46237620/how-to-install-debugging-tools-with-visual-studio-2017-installer) entry.
 
 * Desktop development with C++
 * MFC/ATL support
