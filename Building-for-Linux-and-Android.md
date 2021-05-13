@@ -68,9 +68,10 @@ These instructions are tested on a Windows 10 Hyper-V Ubuntu image, though where
 * `echo "target_os = [ 'android' ]" >> ../.gclient`
 * `gclient sync`
 
-12. Install the Android Build Dependencies
+12. Install the Android Build Dependencies and run the hooks
 
 *  `build/install-build-deps-android.sh`
+*  `gclient runhooks`
 
 13. Fetch the fork over the existing checkout
 
