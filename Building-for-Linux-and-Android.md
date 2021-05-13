@@ -64,8 +64,8 @@ These instructions are tested on a Windows 10 Hyper-V Ubuntu image, though where
 
 11. Add the Android target OS to the .gclient file and re-sync.
 
+* `echo "target_os = [ 'android' ]" >> .gclient`
 * `cd src`
-* `echo "target_os = [ 'android' ]" >> ../.gclient`
 * `gclient sync`
 
 12. Install the Android Build Dependencies and run the hooks
